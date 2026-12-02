@@ -1,38 +1,85 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Learning Starter</title>    
+  </head>
+  <body>
+    <h1>Table1</h1>
+    <table border="1">
+      <tr>
+        <td>A</td>
+        <td>B</td>
+        <td>C</td>
+      </tr>
+      <tr>
+        <td>D</td>
+        <td>E</td>
+        <td>F</td>
+      </tr>
+      <tr>
+        <td>G</td>
+        <td>H</td>
+        <td>I</td>  
+      </tr>
+    </table>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Library Book borrowing</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+  <h1>Table2</h1>
+     <table border="1">
+        <tr>
+          <td colspan="2">A</td>
+          <td>B</td>
+        </tr>
+        <tr>
+          <td rowspan="2">C</td>
+          <td>D</td>
+          <td>E</td>
+        </tr>
+        <tr>
+          <td>F</td>
+          <td>G</td>  
+        </tr>  
+     </table>
+   <h1>Table3</h1>
+   <table border="1">
+      <tr>
+        <td>1</td>
+        <td>2</td>
+        <td>3</td>
+        <td rowspan="5">14</td>
+      </tr>
+      <tr>
+        <td colspan="2">4</td>
+        <td rowspan="3">5</td>
+      </tr>
+      <tr>
+        <td colspan="2">6</td>  
+      </tr> 
+      <tr>
+        <td rowspan="2">7</td>
+        <td colspan="2">8</td>
+      </tr>
+      <tr>
+        <td>9</td>
+        <td colspan="1">10</td>
+      </tr>
+   </table>
 
-<body>
 
-    <h1>Central Library Book borrowing</h1>
 
-    <form id="studentForm">
 
-        <label for="studentname">Student Name:</label>
-        <input type="text" id="studentname" name="studentname" required>
 
-        <label for="book">Book title:</label>
-        <input type="text" id="book" name="book">
 
-        <ul id="booklist" aria-label="Books to borrow"></ul>
-        <p id="message" role="status" aria-live="polite"></p>
-        <div class="actions">
-            <button type="button" onclick="addBook()">Add Book</button>
-            <button type="button" onclick="confirmBorrow()">Confirm Borrowing</button>
-        </div>
 
-    </form>
-    <h3>Available Books</h3>
-    <ul id="booklist"></ul>
 
-    <script src="script.js"></script>
 
-</body>
 
+
+
+
+
+
+    <script src="i.js" defer></script>
+  </body>
 </html>
